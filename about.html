@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Puritan Dry Cleaners | PERC-Free Family Cleaners Tequesta FL | Netlify</title>
+    <meta name="description"
+        content="25+ years of PERC-free garment care in Tequesta, FL. Green Cleaners certified, 4.7-star rated, family-owned. Serving all of Palm Beach County.">
+    <link rel="canonical" href="https://puritandc.netlify.app/about.html">
+    <link rel="icon" type="image/webp"
+        href="https://puritandc.com/wp-content/uploads/2025/09/puritan-cleaners-e1757136253875.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --blue: #1a5f8a;
+            --blue-dark: #0f3f5e;
+            --blue-light: #e8f3fb;
+            --gold: #C8A84B;
+            --dark: #1a1e24;
+            --text: #2d3540;
+            --gray: #6c757d;
+            --white: #ffffff;
+            --max-w: 1180px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(26, 95, 138, 0.15);
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+        }
+
+        .logo img {
+            height: 48px;
+            width: auto;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        nav a {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text);
+            transition: color .2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--blue);
+        }
+
+        .nav-cta {
+            background: var(--blue);
+            color: var(--white) !important;
+            padding: 9px 20px;
+            border-radius: 6px;
+            font-size: 14px !important;
+            transition: background .2s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--blue-dark) !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--text);
+            border-radius: 2px;
+        }
+
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 70px;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            border-bottom: 2px solid var(--blue-light);
+            padding: 24px;
+            flex-direction: column;
+            gap: 16px;
+            z-index: 99;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .1);
+        }
+
+        .mobile-nav.open {
+            display: flex;
+        }
+
+        .mobile-nav a {
+            font-size: 16px;
+            font-weight: 600;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--blue-light);
+        }
+
+        .page-hero {
+            background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+            padding: 80px 24px;
+            text-align: center;
+        }
+
+        .page-hero-tag {
+            display: inline-block;
+            background: rgba(200, 168, 75, 0.2);
+            border: 1px solid rgba(200, 168, 75, 0.5);
+            color: var(--gold);
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: .5px;
+            margin-bottom: 16px;
+        }
+
+        .page-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .page-hero h1 span {
+            color: var(--gold);
+        }
+
+        .page-hero p {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 17px;
+            max-width: 560px;
+            margin: 0 auto 20px;
+        }
+
+        .breadcrumb {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 13px;
+        }
+
+        .breadcrumb a {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+
+        section {
+            padding: 80px 24px;
+        }
+
+        .container {
+            max-width: var(--max-w);
+            margin: 0 auto;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: var(--blue-light);
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: 4px;
+            margin-bottom: 14px;
+        }
+
+        h2.section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 16px;
+        }
+
+        .section-sub {
+            color: var(--gray);
+            font-size: 16px;
+            max-width: 560px;
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 60px;
+            margin-top: 40px;
+        }
+
+        .story-text p {
+            margin-bottom: 18px;
+            font-size: 16px;
+            color: var(--text);
+        }
+
+        .timeline {
+            margin-top: 32px;
+            border-left: 3px solid var(--blue);
+            padding-left: 24px;
+        }
+
+        .timeline-item {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: var(--blue);
+            border-radius: 50%;
+            border: 2px solid var(--white);
+            box-shadow: 0 0 0 2px var(--blue);
+        }
+
+        .timeline-year {
+            font-weight: 700;
+            color: var(--blue);
+            font-size: 14px;
+        }
+
+        .timeline-desc {
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        .sidebar-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .trust-card {
+            background: var(--blue-light);
+            border-radius: 12px;
+            padding: 24px;
+            border: 1px solid #c8dff0;
+        }
+
+        .trust-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 12px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .trust-item::before {
+            content: '';
+            width: 16px;
+            height: 16px;
+            background: var(--blue);
+            border-radius: 50%;
+            flex-shrink: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='white'%3E%3Cpath d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z'/%3E%3C/svg%3E");
+            background-size: cover;
+        }
+
+        .location-card {
+            background: var(--white);
+            border: 1px solid #c8dff0;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .location-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .location-card p {
+            font-size: 14px;
+            color: var(--gray);
+            margin-bottom: 6px;
+        }
+
+        .rating-card {
+            background: var(--blue-dark);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .rating-big {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--gold);
+        }
+
+        .rating-stars {
+            color: var(--gold);
+            font-size: 20px;
+            margin: 4px 0;
+        }
+
+        .rating-label {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 13px;
+        }
+
+        .highlights {
+            background: var(--blue-light);
+            padding: 80px 24px;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .highlight-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            border: 1px solid #c8dff0;
+        }
+
+        .highlight-icon {
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .highlight-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .highlight-card p {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .philosophy-text p {
+            font-size: 16px;
+            color: var(--text);
+            margin-bottom: 18px;
+        }
+
+        .philosophy-card {
+            background: var(--blue-dark);
+            border-radius: 14px;
+            padding: 36px;
+        }
+
+        .philosophy-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .check-item {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .check-icon {
+            background: var(--gold);
+            color: var(--dark);
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .philosophy-btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--dark);
+            padding: 12px 24px;
+            border-radius: 7px;
+            font-weight: 700;
+            font-size: 15px;
+            margin-top: 20px;
+            transition: opacity .2s;
+        }
+
+        .philosophy-btn:hover {
+            opacity: 0.9;
+        }
+
+        .citations {
+            background: var(--blue-light);
+            padding: 60px 24px;
+        }
+
+        .citations h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark);
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .citations-sub {
+            text-align: center;
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 32px;
+        }
+
+        .citation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .citation-link {
+            display: block;
+            background: var(--white);
+            border: 1px solid #c8dff0;
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 12px;
+            color: var(--blue);
+            word-break: break-all;
+            transition: background .2s;
+        }
+
+        .citation-link:hover {
+            background: #d4eaf7;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+            padding: 80px 24px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 16px;
+            max-width: 520px;
+            margin: 0 auto 32px;
+        }
+
+        .cta-btns {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn-primary {
+            background: var(--gold);
+            color: var(--dark);
+            padding: 13px 28px;
+            border-radius: 7px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: opacity .2s;
+        }
+
+        .cta-btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .cta-btn-outline {
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            color: var(--white);
+            padding: 11px 26px;
+            border-radius: 7px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: border-color .2s;
+        }
+
+        .cta-btn-outline:hover {
+            border-color: var(--white);
+        }
+
+        footer {
+            background: var(--dark);
+            color: rgba(255, 255, 255, 0.85);
+            padding: 60px 24px 0;
+        }
+
+        .footer-inner {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 40px;
+        }
+
+        footer .logo img {
+            height: 40px;
+            margin-bottom: 16px;
+            filter: brightness(0) invert(1);
+        }
+
+        .footer-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.7;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .footer-social a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity .2s;
+        }
+
+        .footer-social a:hover {
+            opacity: 0.85;
+        }
+
+        .footer-social a.fb {
+            background: #1877F2;
+        }
+
+        .footer-social a.ig {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+        }
+
+        .footer-social svg {
+            width: 18px;
+            height: 18px;
+            fill: white;
+        }
+
+        .footer-col h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .footer-col a {
+            display: block;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 8px;
+            transition: color .2s;
+        }
+
+        .footer-col a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 18px 0;
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            max-width: var(--max-w);
+            margin: 0 auto;
+        }
+
+        @media (max-width: 900px) {
+
+            .story-grid,
+            .philosophy-grid,
+            .footer-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .highlights-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .citation-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .highlights-grid,
+            .citation-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo"><a href="index.html"><img
+                        src="https://puritandc.com/wp-content/uploads/2025/09/puritan-cleaners-e1757136253875.webp"
+                        alt="Puritan Dry Cleaners Logo"></a></div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="nav-cta">Schedule Pickup</a>
+            </nav>
+            <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html">Schedule Pickup</a>
+    </div>
+
+    <div class="page-hero">
+        <div class="page-hero-tag">&#127807; Our Story</div>
+        <h1>The Family Behind <span>Puritan Dry Cleaners</span></h1>
+        <p>Over 25 years of PERC-free garment care, trusted by Palm Beach County families and businesses.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; About Us</div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-text">
+                    <div class="section-tag">Our Story</div>
+                    <h2 class="section-title">More Than a Dry Cleaner, a Community Institution</h2>
+                    <p><a href="index.html" style="color:var(--blue);font-weight:700;">Puritan Dry Cleaners</a> has been
+                        a fixture in the Tequesta community for over 25 years. From a single location at 150 US-1 in the
+                        Tequesta Fashion Mall, the business has quietly built one of the most loyal customer bases in
+                        Palm Beach County, earning that loyalty not through marketing, but through consistently
+                        excellent work.</p>
+                    <p>The story of Puritan is really a story about choices. When most dry cleaners were still using
+                        perchloroethylene as their primary cleaning solvent, Puritan chose a different path. We
+                        transitioned away from PERC entirely, replacing it with an organic, biodegradable solution that
+                        breaks down into water, silica, and carbon dioxide. No toxic residue. No environmental damage.
+                        Just clean clothes.</p>
+                    <p>That same willingness to do things differently shows up in every aspect of how we operate. Our
+                        seamstresses work on premises. Our cleaning specialists evaluate each garment individually. Our
+                        pickup and delivery service is genuinely free, with no minimum orders and no hidden fees. These
+                        are small things, but they add up to a very different experience than what most dry cleaners
+                        offer.</p>
+                    <p>Today, Puritan serves customers from Tequesta to Stuart to West Palm Beach. We have been
+                        recognized among America's Best Cleaners and hold Green Cleaners Council certification,
+                        credentials earned through consistent performance over many years.</p>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">Early Years</div>
+                            <div class="timeline-desc">Family-owned dry cleaning business established in Tequesta, FL at
+                                150 US-1.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Service Expansion</div>
+                            <div class="timeline-desc">PERC-free transition completed. First dry cleaner in Palm Beach
+                                County to earn Green Cleaners Council certification.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Pickup &amp; Delivery Launch</div>
+                            <div class="timeline-desc">Free pickup and delivery launched across a 20-mile radius,
+                                expanding access to all communities we serve.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Now</div>
+                            <div class="timeline-desc">Over 25 years in business, 4.7-star Google rating, recognized
+                                among America's Best Cleaners, serving Palm Beach and Martin County communities.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sidebar-stack">
+                    <div class="trust-card">
+                        <h4>Trust Signals</h4>
+                        <div class="trust-item">PERC-Free Certified</div>
+                        <div class="trust-item">Green Cleaners Council Member</div>
+                        <div class="trust-item">America's Best Cleaners Recognized</div>
+                        <div class="trust-item">Family-Owned &amp; Operated</div>
+                        <div class="trust-item">In Business 25+ Years</div>
+                        <div class="trust-item">All Work Done On Premises</div>
+                    </div>
+                    <div class="location-card">
+                        <h4>Find Us</h4>
+                        <p>&#128205; 150 US-1, Tequesta, FL 33469</p>
+                        <p>&#127968; Tequesta Fashion Mall</p>
+                        <p>&#128222; <a href="tel:+15617461400" style="color:var(--blue);">+1 561-746-1400</a></p>
+                        <p>&#128140; <a href="mailto:puritandryc@gmail.com"
+                                style="color:var(--blue);">puritandryc@gmail.com</a></p>
+                    </div>
+                    <div class="rating-card">
+                        <div class="rating-big">4.7</div>
+                        <div class="rating-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
+                        <div class="rating-label">Google Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="highlights">
+        <div class="container">
+            <div class="section-tag">What Makes Us Different</div>
+            <h2 class="section-title">Six Reasons Customers Keep Coming Back</h2>
+            <p class="section-sub">Built on a foundation of ethics, expertise, and genuine care for every garment we
+                touch.</p>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#127807;</div>
+                    <h4>Genuinely Eco-Friendly</h4>
+                    <p>Our PERC-free cleaning process is not a marketing claim. We transitioned away from harsh solvents
+                        entirely, replacing them with an organic formula that is safe for garments, customers, and the
+                        environment alike.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#128666;</div>
+                    <h4>Free Pickup, Zero Hassle</h4>
+                    <p>Our pickup and delivery service is free, comes with no minimums, and covers a 20-mile radius from
+                        Tequesta. We even offer a Drop Spot system so you don't need to be home when we collect your
+                        order.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#127941;</div>
+                    <h4>Award-Recognized Quality</h4>
+                    <p>Recognition among America's Best Cleaners comes from years of consistent performance during
+                        annual on-site inspections and monthly quality monitoring. We have earned it through the work.
+                    </p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#9986;&#65039;</div>
+                    <h4>Expert In-House Seamstresses</h4>
+                    <p>Our tailoring team handles alterations, repairs, and finishing on premises. Customers frequently
+                        mention our seamstresses in reviews, and minor repairs come included with your cleaning at no
+                        extra charge.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#128142;</div>
+                    <h4>Couture and Bridal Specialists</h4>
+                    <p>Designer garments and wedding gowns receive individualized treatment from a specialized team.
+                        Every piece is evaluated on its own merits before cleaning begins, protecting construction and
+                        fabric integrity.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">&#128203;</div>
+                    <h4>Certified Green Operations</h4>
+                    <p>Our Green Cleaners Council certification covers wetcleaning capabilities, hanger recycling,
+                        energy and water conservation, and ongoing staff environmental training. Sustainability is built
+                        into daily operations.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-text">
+                    <div class="section-tag">Our Approach</div>
+                    <h2 class="section-title">Cleaning Done with Intention</h2>
+                    <p>There is a real difference between a dry cleaner that processes garments and one that actually
+                        cares for them. At Puritan, the distinction comes down to how we approach every order. Each item
+                        is evaluated for fabric type, construction, and condition before it ever meets a solvent. That
+                        attention prevents damage and produces results that simply cannot be achieved when garments are
+                        processed in bulk without examination.</p>
+                    <p>Our eco-friendly process supports this philosophy. The organic solvent we use is gentler on
+                        fibers than PERC while being equally effective at removing soils, odors, and stains. Garments
+                        come back cleaner, last longer, and do not carry the residue that harsher chemicals leave
+                        behind.</p>
+                    <p>After 25 years in business, the reason customers return is not a loyalty program or discounting.
+                        It is the consistent experience of picking up their clothes and finding them in better condition
+                        than expected. That is the standard we hold ourselves to, order after order.</p>
+                </div>
+                <div class="philosophy-card">
+                    <h4>What Guides Our Work</h4>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>Every garment evaluated individually before
+                            cleaning</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>PERC-free, biodegradable solvent used
+                            exclusively</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>All cleaning and alterations performed on
+                            premises</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>Free pickup and delivery with no hidden
+                            conditions</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>Minor repairs included with cleaning at no extra
+                            cost</span>
+                    </div>
+                    <div class="check-item">
+                        <div class="check-icon">&#10003;</div><span>Green Cleaners Council standards maintained
+                            daily</span>
+                    </div>
+                    <a href="contact.html" class="philosophy-btn">Schedule Free Pickup</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="citations">
+        <div class="container">
+            <h2>Also Check Us At</h2>
+            <p class="citations-sub">Find Puritan Dry Cleaners across the web</p>
+            <div class="citation-grid">
+                <a href="https://www.facebook.com/Puritandrycleaner/" class="citation-link"
+                    target="_blank">facebook.com/Puritandrycleaner</a>
+                <a href="https://www.instagram.com/puritan_drycleaner/" class="citation-link"
+                    target="_blank">instagram.com/puritan_drycleaner</a>
+                <a href="https://www.yelp.com/biz/puritan-dry-cleaners-tequesta-3" class="citation-link"
+                    target="_blank">yelp.com/biz/puritan-dry-cleaners-tequesta-3</a>
+                <a href="https://www.brownbook.net/business/54836606/puritan-dry-cleaners" class="citation-link"
+                    target="_blank">brownbook.net/business/54836606/puritan-dry-cleaners</a>
+                <a href="https://www.storeboard.com/puritandrycleaners" class="citation-link"
+                    target="_blank">storeboard.com/puritandrycleaners</a>
+                <a href="https://www.tupalo.co/tequesta-florida/puritan-dry-cleaners-us" class="citation-link"
+                    target="_blank">tupalo.co/tequesta-florida/puritan-dry-cleaners-us</a>
+                <a href="https://www.callupcontact.com/b/businessprofile/Puritan_Dry_Cleaners/9977642"
+                    class="citation-link"
+                    target="_blank">callupcontact.com/b/businessprofile/Puritan_Dry_Cleaners/9977642</a>
+                <a href="https://www.topgoogle.com/listing/puritan-dry-cleaners/" class="citation-link"
+                    target="_blank">topgoogle.com/listing/puritan-dry-cleaners</a>
+                <a href="https://www.addonbiz.com/listing/150-us-1-tequesta-fl-33469-united-states-puritan-dry-cleaners/"
+                    class="citation-link" target="_blank">addonbiz.com/listing/150-us-1-tequesta-fl-33469</a>
+                <a href="https://www.supplyautonomy.com/puritandrycleaners.us" class="citation-link"
+                    target="_blank">supplyautonomy.com/puritandrycleaners.us</a>
+                <a href="https://bizidex.com/en/puritan-dry-cleaners-dry-cleaners-878058" class="citation-link"
+                    target="_blank">bizidex.com/en/puritan-dry-cleaners-dry-cleaners-878058</a>
+                <a href="https://ezlocal.com/fl/tequesta/dry-cleaner/095189152" class="citation-link"
+                    target="_blank">ezlocal.com/fl/tequesta/dry-cleaner/095189152</a>
+                <a href="https://localitybiz.com/38840475/puritan-dry-cleaners-tequesta" class="citation-link"
+                    target="_blank">localitybiz.com/38840475/puritan-dry-cleaners-tequesta</a>
+                <a href="https://trueen.com/business/listing/puritan-dry-cleaners/709740" class="citation-link"
+                    target="_blank">trueen.com/business/listing/puritan-dry-cleaners/709740</a>
+                <a href="https://www.cybo.com/US-biz/puritan-dry-cleaners_13" class="citation-link"
+                    target="_blank">cybo.com/US-biz/puritan-dry-cleaners_13</a>
+                <a href="https://www.youbiz.com/listing/puritan-dry-cleaners.html" class="citation-link"
+                    target="_blank">youbiz.com/listing/puritan-dry-cleaners.html</a>
+                <a href="https://www.americansearch.info/tequesta/clothing-accessories/puritan-dry-cleaners"
+                    class="citation-link" target="_blank">americansearch.info/tequesta/puritan-dry-cleaners</a>
+                <a href="https://www.a-zbusinessfinder.com/business-directory/Puritan-Dry-Cleaners-Tequesta-Florida-USA/34457688/"
+                    class="citation-link" target="_blank">a-zbusinessfinder.com/Puritan-Dry-Cleaners-Tequesta</a>
+                <a href="https://www.find-us-here.com/businesses/Puritan-Dry-Cleaners-Tequesta-Florida-USA/34457688/"
+                    class="citation-link" target="_blank">find-us-here.com/Puritan-Dry-Cleaners-Tequesta</a>
+                <a href="https://www.freelistingusa.com/listings/puritan-dry-cleaners" class="citation-link"
+                    target="_blank">freelistingusa.com/listings/puritan-dry-cleaners</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <div class="container">
+            <h2>Ready to Experience the Puritan Difference?</h2>
+            <p>Schedule a free pickup today and see why Palm Beach County families have trusted us for over 25 years.
+            </p>
+            <div class="cta-btns">
+                <a href="contact.html" class="cta-btn-primary">Schedule Free Pickup</a>
+                <a href="contact.html" class="cta-btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <div class="logo"><img
+                        src="https://puritandc.com/wp-content/uploads/2025/09/puritan-cleaners-e1757136253875.webp"
+                        alt="Puritan Dry Cleaners"></div>
+                <p class="footer-desc">Family-owned dry cleaners in Tequesta, FL. Proudly PERC-free and eco-certified,
+                    serving Palm Beach County for over 25 years.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/Puritandrycleaner/" class="fb" target="_blank"
+                        aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/puritan_drycleaner/" class="ig" target="_blank"
+                        aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html">Schedule Pickup</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <a href="tel:+15617461400">+1 561-746-1400</a>
+                <a href="mailto:puritandryc@gmail.com">puritandryc@gmail.com</a>
+                <a>150 US-1, Tequesta, FL 33469</a>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 Puritan Dry Cleaners. All rights reserved. | Tequesta, FL 33469</div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileNav').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>
